@@ -1,0 +1,11 @@
+.venv
+
+.DS_Store
+*.pyc
+.idea
+*.iml
+
+/resources/
+*.sqlite3
+
+.env
